@@ -1,10 +1,7 @@
 import pandas as pd
 
-class ManHourView:
-    def show_summary(self, summary):
-        for k, v in summary.items():
-            print(f"{k}: {v}")
 
+class ManHourView:
     def save_to_excel(self, daily_df, summary, output_file):
         summary_df = pd.DataFrame([summary])
 

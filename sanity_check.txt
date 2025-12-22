@@ -1,0 +1,13 @@
+Total rows after cleaning: 2716
+Train rows: 2172
+Test rows: 544
+Predictions generated on TEST ONLY: 544 rows
+
+Feature list:
+['cod', 'bod', 'tss', 'temp', 'ph', 'year', 'month']
+
+Target list:
+['cod_out', 'bod_out', 'tss_out']
+
+Missing removed: 0 (0.00%)
+Outliers removed: 492 (15.34%) using iqr
